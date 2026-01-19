@@ -1,0 +1,73 @@
+html, body{
+    height: 100%;
+    margin: 0;
+    background-color: antiquewhite;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    display: flex;
+    flex-direction: column;
+}
+main{
+    flex: 1;
+}
+h1{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+h2{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+
+}
+h3{ 
+    text-align: left;
+    margin-left: 20px;
+    
+
+}
+.objetosPizza{
+    text-align: left;
+    margin-left: 20px;
+    max-width: 600px;   
+    
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+#listaPizza {
+  list-style: none;
+  padding: 0;
+}
+
+#listaPizza li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.nombre {
+  flex: 2;
+}
+
+.precio {
+  flex: 1;
+  text-align: right;
+}
+
+.cantidad {
+  width: 60px;
+}
+
+
+
+
+footer{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
